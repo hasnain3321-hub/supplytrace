@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+<title>SupplyTrace | Supply Chain Intelligence</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+
+<body>
+
+<aside>
+    <div class="brand">
+        <div class="logo">S</div>
+        <div>Supply<span>Trace</span></div>
+    </div>
+
+    <p class="nav-label">WORKSPACE</p>
+
+    <nav>
+        <a href="#overview">◫ &nbsp; Overview</a>
+        <a href="#inventory">▤ &nbsp; Inventory</a>
+        <a href="#integrity">◇ &nbsp; Integrity</a>
+        <a href="#pipeline">↳ &nbsp; CI Pipeline</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <div class="avatar">HN</div>
+        <div>
+            <b>Hasnain Naqvi</b>
+            <small>DevSecOps Portfolio</small>
+        </div>
+    </div>
+</aside>
+
+<main>
+
+<header>
+    <div>
+        <small>SECURITY / SOFTWARE SUPPLY CHAIN</small>
+        <h1>Inventory overview</h1>
+    </div>
+
+    <div class="actions">
+        <button id="theme">Dark mode</button>
+        <a class="github"
+           href="https://github.com/hasnain3321-hub/supplytrace"
+           target="_blank" rel="noopener">
+           GitHub ↗
+        </a>
+    </div>
+</header>
+
+<div id="error" role="alert"></div>
+
+<section class="hero" id="overview">
+
+    <div>
+        <div class="hero-label">HISTORICAL CI ASSESSMENT</div>
+
+        <h2>Know what ships.</h2>
+
+        <p>
+            Verified software inventory and
+            dependency drift analysis.
+        </p>
+
+        <div class="target">
+            dependencyguard:0.1
+        </div>
+    </div>
+
+    <div class="hero-result">
+        <div class="shield">✓</div>
+        <strong id="decision">Checking</strong>
+        <small id="assessment"></small>
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <article>
+        <small>SBOM COMPONENTS</small>
+        <strong id="components">--</strong>
+        <span id="format">CycloneDX</span>
+    </article>
+
+    <article>
+        <small>TRACKED PACKAGES</small>
+        <strong id="packages">--</strong>
+        <span>Alpine + Python</span>
+    </article>
+
+    <article>
+        <small>DEPENDENCY DRIFT</small>
+        <strong id="drift">--</strong>
+        <span>Against approved baseline</span>
+    </article>
+
+    <article>
+        <small>AUTOMATED TESTS</small>
+        <strong id="tests">--</strong>
+        <span>Integrity and drift tests</span>
+    </article>
+
+</section>
+
+<section class="grid">
+
+    <article class="panel">
+        <div class="panel-head">
+            <h3>Package distribution</h3>
+            <small>ECOSYSTEMS</small>
+        </div>
+
+        <div class="chart-wrap">
+            <div class="donut" id="donut">
+                <div>
+                    <strong id="donut-total">--</strong>
+                    <small>Packages</small>
+                </div>
+            </div>
+
+            <div class="legend">
+                <p>
+                    <i class="blue"></i>
+                    Alpine
+                    <b id="apk">--</b>
+                </p>
+
+                <p>
+                    <i class="cyan"></i>
+                    Python
+                    <b id="pypi">--</b>
+                </p>
+            </div>
+        </div>
+    </article>
+
+    <article class="panel">
+        <div class="panel-head">
+            <h3>Component inventory</h3>
+            <small>SBOM</small>
+        </div>
+
+        <div id="component-bars"></div>
+    </article>
+
+</section>
+
+<section class="panel" id="inventory">
+
+    <div class="panel-head">
+        <div>
+            <h3>Package explorer</h3>
+            <small id="count">Loading inventory</small>
+        </div>
+
+        <div class="actions">
+            <input id="search"
+                   placeholder="Search packages..."
+                   aria-label="Search packages">
+
+            <select id="filter" aria-label="Filter ecosystem">
+                <option value="all">All ecosystems</option>
+                <option value="pypi">Python</option>
+                <option value="apk">Alpine</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Package</th>
+                    <th>Version</th>
+                    <th>Ecosystem</th>
+                    <th>Component</th>
+                    <th>Baseline</th>
+                </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+        </table>
+    </div>
+
+    <div class="pagination">
+        <button id="prev">← Previous</button>
+        <span id="page"></span>
+        <button id="next">Next →</button>
+    </div>
+
+</section>
+
+<section class="grid" id="integrity">
+
+    <article class="panel">
+        <div class="panel-head">
+            <h3>Artifact integrity</h3>
+            <span class="badge" id="verified">Pending</span>
+        </div>
+
+        <small>SHA-256 CHECKSUM</small>
+        <code id="checksum"></code>
+
+        <small>DOCKER IMAGE ID</small>
+        <code id="image"></code>
+
+        <small>VERIFIED COMMIT</small>
+        <code id="commit"></code>
+    </article>
+
+    <article class="panel">
+        <div class="panel-head">
+            <h3>Dependency changes</h3>
+            <small>DRIFT ANALYSIS</small>
+        </div>
+
+        <div class="change">
+            <span>Added packages</span>
+            <b id="added">--</b>
+        </div>
+
+        <div class="change">
+            <span>Removed packages</span>
+            <b id="removed">--</b>
+        </div>
+
+        <div class="change">
+            <span>Version changes</span>
+            <b id="changed">--</b>
+        </div>
+
+        <div class="change">
+            <span>Approved packages</span>
+            <b id="approved">--</b>
+        </div>
+
+    </article>
+
+</section>
+
+<section class="panel" id="pipeline">
+    <div class="panel-head">
+        <h3>Jenkins pipeline</h3>
+        <span class="badge" id="stage-count">Loading</span>
+    </div>
+
+    <div class="pipeline" id="stages"></div>
+</section>
+
+<footer>
+    SupplyTrace · Software Supply Chain Intelligence
+    <br>
+    Developed by Syed Muhammad Hasnain Abbas Naqvi
+    <br>
+    DevOps Academy · Day 40/100
+    <br>
+    Historical assessment of configured integrity and drift controls.
+</footer>
+
+</main>
+</body>
+</html>

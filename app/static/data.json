@@ -1,0 +1,258 @@
+{
+  "components": 909,
+  "types": {
+    "library": 35,
+    "application": 1,
+    "operating-system": 1,
+    "file": 872
+  },
+  "ecosystems": {
+    "apk": 30,
+    "pypi": 5,
+    "generic": 1,
+    "other": 873
+  },
+  "packages": [
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "type": "library",
+      "ecosystem": "pypi"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "type": "library",
+      "ecosystem": "pypi"
+    },
+    {
+      "name": "idna",
+      "version": "3.22",
+      "type": "library",
+      "ecosystem": "pypi"
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "type": "library",
+      "ecosystem": "pypi"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.1",
+      "type": "library",
+      "ecosystem": "pypi"
+    },
+    {
+      "name": ".python-rundeps",
+      "version": "20261211.235826",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "alpine-baselayout",
+      "version": "3.7.2-r1",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "alpine-baselayout-data",
+      "version": "3.7.2-r1",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "alpine-keys",
+      "version": "2.6-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "alpine-release",
+      "version": "3.24.4-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "apk-tools",
+      "version": "3.0.13-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "busybox",
+      "version": "1.37.0-r35",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "busybox-binsh",
+      "version": "1.37.0-r35",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "ca-certificates",
+      "version": "20261020-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "ca-certificates-bundle",
+      "version": "20261020-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "gdbm",
+      "version": "1.26-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "libapk",
+      "version": "3.0.13-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "libbz2",
+      "version": "1.0.8-r6",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "libcrypto3",
+      "version": "3.5.10-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "libffi",
+      "version": "3.8.3-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "libncursesw",
+      "version": "6.6_p20260516-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "libpanelw",
+      "version": "6.6_p20260516-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "libssl3",
+      "version": "3.5.10-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "libuuid",
+      "version": "2.42.3-r1",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "musl",
+      "version": "1.2.6-r3",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "musl-utils",
+      "version": "1.2.6-r3",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "ncurses-terminfo-base",
+      "version": "6.6_p20260516-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "readline",
+      "version": "8.3.3-r1",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "scanelf",
+      "version": "1.3.9-r1",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "sqlite-libs",
+      "version": "3.54.1-r1",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "ssl_client",
+      "version": "1.37.0-r35",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026f-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "xz-libs",
+      "version": "5.8.5-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "zlib",
+      "version": "1.4-r0",
+      "type": "library",
+      "ecosystem": "apk"
+    },
+    {
+      "name": "zstd-libs",
+      "version": "1.6.0-r1",
+      "type": "library",
+      "ecosystem": "apk"
+    }
+  ],
+  "drift": {
+    "added": {},
+    "removed": {},
+    "changed": {},
+    "total_drift": 0,
+    "approved_packages": 35,
+    "current_packages": 35,
+    "coverage": {
+      "apk": 30,
+      "pypi": 5
+    },
+    "decision": "PASS"
+  },
+  "checksum": "ec4bcac62170fc29b4012c012eba1e233da8f3af9e7ffd96d7f27d00ad19e8e1",
+  "image": "sha256:0868247316c981646dd81c6fc945be30822130b3561ee91d5f6e209417572bd3",
+  "commit": "4d208b18dee3915a2ebc3b7a33dd6145b504a6b6",
+  "tests": 17,
+  "format": "CycloneDX",
+  "specification": "1.7",
+  "assessment": "22 December 2026",
+  "stages": [
+    "Checkout",
+    "Validate",
+    "Automated Tests",
+    "Verify Image",
+    "Generate SBOM",
+    "Inventory Analysis",
+    "Dependency Drift",
+    "Artifact Verification",
+    "Release Eligibility"
+  ]
+}

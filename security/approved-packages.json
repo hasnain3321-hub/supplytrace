@@ -1,0 +1,113 @@
+{
+  "packages": {
+    "apk:alpine/.python-rundeps": [
+      "20261211.235826"
+    ],
+    "apk:alpine/alpine-baselayout": [
+      "3.7.2-r1"
+    ],
+    "apk:alpine/alpine-baselayout-data": [
+      "3.7.2-r1"
+    ],
+    "apk:alpine/alpine-keys": [
+      "2.6-r0"
+    ],
+    "apk:alpine/alpine-release": [
+      "3.24.4-r0"
+    ],
+    "apk:alpine/apk-tools": [
+      "3.0.13-r0"
+    ],
+    "apk:alpine/busybox": [
+      "1.37.0-r35"
+    ],
+    "apk:alpine/busybox-binsh": [
+      "1.37.0-r35"
+    ],
+    "apk:alpine/ca-certificates": [
+      "20261020-r0"
+    ],
+    "apk:alpine/ca-certificates-bundle": [
+      "20261020-r0"
+    ],
+    "apk:alpine/gdbm": [
+      "1.26-r0"
+    ],
+    "apk:alpine/libapk": [
+      "3.0.13-r0"
+    ],
+    "apk:alpine/libbz2": [
+      "1.0.8-r6"
+    ],
+    "apk:alpine/libcrypto3": [
+      "3.5.10-r0"
+    ],
+    "apk:alpine/libffi": [
+      "3.8.3-r0"
+    ],
+    "apk:alpine/libncursesw": [
+      "6.6_p20260516-r0"
+    ],
+    "apk:alpine/libpanelw": [
+      "6.6_p20260516-r0"
+    ],
+    "apk:alpine/libssl3": [
+      "3.5.10-r0"
+    ],
+    "apk:alpine/libuuid": [
+      "2.42.3-r1"
+    ],
+    "apk:alpine/musl": [
+      "1.2.6-r3"
+    ],
+    "apk:alpine/musl-utils": [
+      "1.2.6-r3"
+    ],
+    "apk:alpine/ncurses-terminfo-base": [
+      "6.6_p20260516-r0"
+    ],
+    "apk:alpine/readline": [
+      "8.3.3-r1"
+    ],
+    "apk:alpine/scanelf": [
+      "1.3.9-r1"
+    ],
+    "apk:alpine/sqlite-libs": [
+      "3.54.1-r1"
+    ],
+    "apk:alpine/ssl_client": [
+      "1.37.0-r35"
+    ],
+    "apk:alpine/tzdata": [
+      "2026f-r0"
+    ],
+    "apk:alpine/xz-libs": [
+      "5.8.5-r0"
+    ],
+    "apk:alpine/zlib": [
+      "1.4-r0"
+    ],
+    "apk:alpine/zstd-libs": [
+      "1.6.0-r1"
+    ],
+    "pypi:certifi": [
+      "2026.11.20"
+    ],
+    "pypi:charset-normalizer": [
+      "3.5.3"
+    ],
+    "pypi:idna": [
+      "3.22"
+    ],
+    "pypi:requests": [
+      "2.34.2"
+    ],
+    "pypi:urllib3": [
+      "2.8.1"
+    ]
+  },
+  "coverage": {
+    "apk": 30,
+    "pypi": 5
+  }
+}
